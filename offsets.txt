@@ -1,6 +1,6 @@
 namespace Instance {
     inline uintptr_t NameHolder = 0x68;
-    inline uintptr_t Name = 0x0;
+    inline uintptr_t NameValue = 0x0;
     inline uintptr_t ClassDescriptor = 0x18;
     inline uintptr_t ClassDescriptorToClassName = 0x8;
     inline uintptr_t Children = 0x70;
