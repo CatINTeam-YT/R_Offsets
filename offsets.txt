@@ -1,0 +1,74 @@
+namespace Instance {
+    inline uintptr_t NameHolder = 0x68;
+    inline uintptr_t Name = 0x0;
+    inline uintptr_t ClassDescriptor = 0x18;
+    inline uintptr_t ClassDescriptorToClassName = 0x8;
+    inline uintptr_t Children = 0x70;
+    inline uintptr_t ChildrenSize = 0x8;
+}
+
+namespace Camera {
+    inline uintptr_t CFrame = 0x10;
+    inline uintptr_t Focus = 0xF0;
+    inline uintptr_t ViewportSize = 0x288;
+    inline uintptr_t Position = 0xE4;
+    inline uintptr_t Rotation = 0xC0;
+}
+
+namespace VisualEngine {
+    inline uintptr_t Dimensions = 0xB10;
+    inline uintptr_t ViewMatrix = 0x830;
+    inline uintptr_t Pointer = 0x8E898F8;
+}
+
+namespace BasePart {
+    inline uintptr_t CastShadow = 0x120;
+    inline uintptr_t Primitive = 0x178;
+}
+
+namespace Primitive {
+    inline uintptr_t Size = 0x1CC;
+    inline uintptr_t Position = 0xD4;
+    inline uintptr_t Rotation = 0xB8;
+}
+
+namespace FakeDataModel {
+    inline uintptr_t Pointer = 0x940F630;
+    inline uintptr_t ToRealDataModel = 0x1F8;
+}
+
+namespace DataModel {
+    inline uintptr_t Workspace = 0x358;
+    inline uintptr_t PlaceId = 0x1A8;
+    inline uintptr_t GameId = 0x1A0;
+}
+
+namespace ScreenGui {
+    inline uintptr_t Enabled = 0x260;
+}
+namespace GuiObject {
+    inline uintptr_t Visible = 0x2B8;
+}
+
+namespace Player {
+    inline uintptr_t Character = 0x2D0;
+    inline uintptr_t ModelInstance = 0x2D0;
+    inline uintptr_t UserId = 0x348;
+}
+
+namespace Players {
+    inline uintptr_t LocalPlayer = 0x118;
+}
+
+namespace Humanoid {
+    inline uintptr_t Health = 0x184;
+    inline uintptr_t MaxHealth = 0x1A0;
+    inline uintptr_t WalkSpeed = 0x1C8;
+    inline uintptr_t WalkSpeedCheck = 0x39C;
+    inline uintptr_t JumpPower = 0x19C;
+    inline uintptr_t RigType = 0x1B8;
+}
+
+namespace Value {
+    inline uintptr_t Value = 0xA0;
+}
