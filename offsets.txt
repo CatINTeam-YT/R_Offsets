@@ -24,12 +24,15 @@ namespace VisualEngine {
 namespace BasePart {
     inline uintptr_t CastShadow = 0x120;
     inline uintptr_t Primitive = 0x178;
+    inline uintptr_t Transparency = 0x118;
+    inline uintptr_t LocalTransparencyModifier = 0xF0;
 }
 
 namespace Primitive {
     inline uintptr_t Size = 0x1CC;
     inline uintptr_t Position = 0xD4;
     inline uintptr_t Rotation = 0xB8;
+    inline uintptr_t PrimitiveFlags = 0x1BE;
 }
 
 namespace FakeDataModel {
